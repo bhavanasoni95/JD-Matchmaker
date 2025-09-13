@@ -1,0 +1,29 @@
+# streamlit==1.28.1
+# pandas==2.0.3
+# numpy==1.24.3
+# sentence-transformers==2.2.2
+# requests==2.31.0
+# plotly==5.17.0
+# PyPDF2==3.0.1
+# langchain==0.0.354
+# langchain-community==0.0.13
+# transformers==4.36.2
+# torch==2.1.1
+# scikit-learn==1.3.2
+# nltk==3.8.1
+# regex==2023.10.3
+
+streamlit
+pandas
+numpy
+sentence-transformers
+requests
+plotly
+PyPDF2
+langchain
+langchain-community
+transformers
+torch
+scikit-learn
+nltk
+regex
